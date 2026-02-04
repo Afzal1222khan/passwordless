@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "99579682383",
+    "project_id": "passwordles",
+    "storage_bucket": "passwordles.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:99579682383:android:825f5f5200d0d21ca9d43a",
+        "android_client_info": {
+          "package_name": "com.example.passwordless"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3CtbofB7n81rtAniJxmxtgOi4FGr_W4E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
